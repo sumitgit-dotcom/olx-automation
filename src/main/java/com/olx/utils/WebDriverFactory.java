@@ -3,35 +3,62 @@ package com.olx.utils;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
-
-import java.time.Duration;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.firefox.FirefoxOptions;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.util.Properties;
 
 public class WebDriverFactory {
+    private static WebDriver driver;
+    private static Properties properties = new Properties();
 
-    private static final ThreadLocal<WebDriver> driverThreadLocal = new ThreadLocal<>();
+    static {
+        try {
+            // Load the config file
+            FileInputStream fis = new FileInputStream("src/main/resources/config.properties");
+            properties.load(fis);
+        } catch (IOException e) {
+            System.out.println("Could not load config.properties, using defaults.");
+        }
+    }
 
     public static WebDriver getDriver() {
-        if (driverThreadLocal.get() == null) {
+        if (driver == null) {
+            String browser = properties.getProperty("browser", "chrome").toLowerCase();
+
+            switch (browser) {
+                case "firefox":
+                    FirefoxOptions firefoxOptions = new FirefoxOptions();
+                    // firefoxOptions.addArguments("--headless"); 
+                    driver = new FirefoxDriver(firefoxOptions);
+                    break;
+
+                case "edge":
+                    EdgeOptions edgeOptions = new EdgeOptions();
+                    // edgeOptions.addArguments("--headless"); 
+                    driver = new EdgeDriver(edgeOptions);
+                    break;
+
+                case "chrome":
+                default:
+                    ChromeOptions chromeOptions = new ChromeOptions();
+                    // chromeOptions.addArguments("--headless"); 
+                    driver = new ChromeDriver(chromeOptions);
+                    break;
+            }
             
-            ChromeOptions options = new ChromeOptions();
-            options.addArguments("--disable-notifications");
-            options.addArguments("--remote-allow-origins=*"); // Helps prevent connection issues
-            
-            // Launch Chrome
-            WebDriver driver = new ChromeDriver(options);
-            
-            driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
             driver.manage().window().maximize();
-            driverThreadLocal.set(driver);
         }
-        return driverThreadLocal.get();
+        return driver;
     }
 
     public static void quitDriver() {
-        WebDriver driver = driverThreadLocal.get();
         if (driver != null) {
             driver.quit();
-            driverThreadLocal.remove(); 
+            driver = null;
         }
     }
 }

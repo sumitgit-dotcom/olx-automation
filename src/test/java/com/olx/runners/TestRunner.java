@@ -8,11 +8,15 @@ import org.testng.annotations.Parameters;
 import org.testng.annotations.Optional;
 
 @CucumberOptions(
-	    features = "src/test/resources/features",
-	    glue = "com.olx.stepdefinitions", // Make sure this matches your steps folder
-	    tags = "@property-search",
-	    plugin = {"pretty"}
-	)
+        features = "src/test/resources/features", 
+        glue = "com.olx.stepdefinitions", 
+        tags = "@PostAd", // <--- THIS RUNS ONLY THE POST AD TEST
+        plugin = {
+                "pretty",
+                "html:target/cucumber-reports/cucumber.html"
+        },
+        monochrome = true
+)
 
 public class TestRunner extends AbstractTestNGCucumberTests {
 	
