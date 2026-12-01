@@ -1,27 +1,134 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-30T12:20:50 IST" name="Default suite" finished-at="2026-11-30T12:20:53 IST" duration-ms="2362">
+  <suite started-at="2026-12-01T14:22:44 IST" name="Default suite" finished-at="2026-12-01T14:31:37 IST" duration-ms="532941">
     <groups>
       <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@50caa560]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-11-30T12:20:50 IST" name="Default test" finished-at="2026-11-30T12:20:53 IST" duration-ms="2362">
+    <test started-at="2026-12-01T14:22:44 IST" name="Default test" finished-at="2026-12-01T14:31:37 IST" duration-ms="532941">
       <class name="com.olx.runners.TestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.olx.runners.TestRunner@50caa560]" started-at="2026-11-30T12:20:50 IST" name="setUpClass" finished-at="2026-11-30T12:20:52 IST" duration-ms="1656" status="PASS">
+        <test-method is-config="true" signature="setBrowser(java.lang.String)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:22:44 IST" name="setBrowser" finished-at="2026-12-01T14:22:44 IST" duration-ms="38" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@1827a871]]>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setBrowser -->
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:22:44 IST" name="setUpClass" finished-at="2026-12-01T14:22:46 IST" duration-ms="1466" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@60a4e619]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@50caa560]" started-at="2026-11-30T12:20:52 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-30T12:20:52 IST" duration-ms="363" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:22:46 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-01T14:24:58 IST" duration-ms="132600" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search for Scooters in Madhya Pradesh"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Category and Location Search"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:24:58 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-01T14:25:21 IST" duration-ms="22685" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Open OLX home page and verify title"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["OLX Home Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:25:21 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-01T14:25:43 IST" duration-ms="21686" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Count and print clickable links on the home page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["OLX Home Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:25:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-01T14:26:44 IST" duration-ms="61206" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Start login using a phone number"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["OLX Home Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:26:44 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-01T14:29:19 IST" duration-ms="154545" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Open the lowest-priced property in Nipania, Indore"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["OLX Home Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:29:19 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-01T14:30:22 IST" duration-ms="63153" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Enter phone number to login while posting an ad"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["OLX Post Ad Login Flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:30:22 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-01T14:31:24 IST" duration-ms="62160" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -34,17 +141,47 @@
               </value>
             </param>
           </params>
-          <exception class="io.cucumber.core.runner.DuplicateStepDefinitionException">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:31:24 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-01T14:31:37 IST" duration-ms="12891" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Apply budget range filter 0-15000 on Washing Machines"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["OLX Electronics & Appliances - Washing Machine Budget Filter"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
             <message>
-              <![CDATA[Duplicate step definitions in com.olx.stepdefinitions.OlxLoginSteps.iNavigateToTheOlxIndiaHomePage() and com.olx.stepdefinitions.OlxSearchSteps.iNavigateToTheOlxIndiaHomePage()]]>
+              <![CDATA[The step 'I am on the OLX home page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("I am on the OLX home page")
+public void i_am_on_the_olx_home_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
             </message>
             <full-stacktrace>
-              <![CDATA[io.cucumber.core.runner.DuplicateStepDefinitionException: Duplicate step definitions in com.olx.stepdefinitions.OlxLoginSteps.iNavigateToTheOlxIndiaHomePage() and com.olx.stepdefinitions.OlxSearchSteps.iNavigateToTheOlxIndiaHomePage()
-at io.cucumber.core.runner.CachingGlue.lambda$prepareGlue$3(CachingGlue.java:278)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at io.cucumber.core.runner.CachingGlue.prepareGlue(CachingGlue.java:272)
-at io.cucumber.core.runner.Runner.runPickle(Runner.java:72)
-at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132)
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'I am on the OLX home page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("I am on the OLX home page")
+public void i_am_on_the_olx_home_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+at io.cucumber.testng.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:23)
+at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:133)
 at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
 at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
 at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
@@ -78,11 +215,11 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- io.cucumber.core.runner.DuplicateStepDefinitionException -->
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.olx.runners.TestRunner@50caa560]" started-at="2026-11-30T12:20:53 IST" name="tearDownClass" finished-at="2026-11-30T12:20:53 IST" duration-ms="216" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.olx.runners.TestRunner@609db43b]" started-at="2026-12-01T14:31:37 IST" name="tearDownClass" finished-at="2026-12-01T14:31:37 IST" duration-ms="220" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->

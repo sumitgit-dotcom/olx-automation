@@ -2,6 +2,7 @@ package com.olx.utils;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 
@@ -9,6 +10,16 @@ public class WebDriverFactory {
     private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
 
     public static WebDriver getDriver() {
+    	
+    	
+    	ChromeOptions options = new ChromeOptions();
+    	options.addArguments(
+    	    "--host-resolver-rules=MAP googleads.g.doubleclick.net 127.0.0.1," +
+    	    "MAP pagead2.googlesyndication.com 127.0.0.1," +
+    	    "MAP tpc.googlesyndication.com 127.0.0.1," +
+    	    "MAP www.googletagservices.com 127.0.0.1," +
+    	    "MAP securepubads.g.doubleclick.net 127.0.0.1"
+    	);
         if (driver.get() == null) {
             // Reads browser from the TestNG XML parameter
             String browser = System.getProperty("browser", "chrome").toLowerCase();

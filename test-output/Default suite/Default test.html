@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>7/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Mon Nov 30 12:20:50 IST 2026</td>
+<td>Started on:</td><td>Tue Dec 01 14:22:44 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>2 seconds (2362 ms)</td>
+<tr><td>Total time:</td><td>532 seconds (532941 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,13 +76,19 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.olx.runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.olx.runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search for flats and apartments and print the results", "OLX Search Functionality"</td>
-<td><div><pre>io.cucumber.core.runner.DuplicateStepDefinitionException: Duplicate step definitions in com.olx.stepdefinitions.OlxLoginSteps.iNavigateToTheOlxIndiaHomePage() and com.olx.stepdefinitions.OlxSearchSteps.iNavigateToTheOlxIndiaHomePage()
-	at io.cucumber.core.runner.CachingGlue.lambda$prepareGlue$3(CachingGlue.java:278)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at io.cucumber.core.runner.CachingGlue.prepareGlue(CachingGlue.java:272)
-	at io.cucumber.core.runner.Runner.runPickle(Runner.java:72)
-	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132)
+<td title='com.olx.runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.olx.runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Apply budget range filter 0-15000 on Washing Machines", "OLX Electronics & Appliances - Washing Machine Budget Filter"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;I am on the OLX home page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given(&quot;I am on the OLX home page&quot;)
+public void i_am_on_the_olx_home_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.testng.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:23)
+	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:133)
 	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
 	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
 	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
@@ -114,13 +120,19 @@ function toggleAllBoxes() {
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div><a href='#' onClick='toggleBox("stack-trace614580607", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace614580607'><pre>io.cucumber.core.runner.DuplicateStepDefinitionException: Duplicate step definitions in com.olx.stepdefinitions.OlxLoginSteps.iNavigateToTheOlxIndiaHomePage() and com.olx.stepdefinitions.OlxSearchSteps.iNavigateToTheOlxIndiaHomePage()
-	at io.cucumber.core.runner.CachingGlue.lambda$prepareGlue$3(CachingGlue.java:278)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at io.cucumber.core.runner.CachingGlue.prepareGlue(CachingGlue.java:272)
-	at io.cucumber.core.runner.Runner.runPickle(Runner.java:72)
-	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1219452728", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1219452728'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;I am on the OLX home page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given(&quot;I am on the OLX home page&quot;)
+public void i_am_on_the_olx_home_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.testng.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:23)
+	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:133)
 	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
 	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
 	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
@@ -153,8 +165,52 @@ function toggleAllBoxes() {
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>0</td>
-<td>com.olx.runners.TestRunner@50caa560</td></tr>
+<td>12</td>
+<td>com.olx.runners.TestRunner@609db43b</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.olx.runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.olx.runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search for flats and apartments and print the results", "OLX Search Functionality"</td>
+<td></td>
+<td>62</td>
+<td>com.olx.runners.TestRunner@609db43b</td></tr>
+<tr>
+<td title='com.olx.runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.olx.runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Open OLX home page and verify title", "OLX Home Page"</td>
+<td></td>
+<td>22</td>
+<td>com.olx.runners.TestRunner@609db43b</td></tr>
+<tr>
+<td title='com.olx.runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.olx.runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Open the lowest-priced property in Nipania, Indore", "OLX Home Page"</td>
+<td></td>
+<td>154</td>
+<td>com.olx.runners.TestRunner@609db43b</td></tr>
+<tr>
+<td title='com.olx.runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.olx.runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Count and print clickable links on the home page", "OLX Home Page"</td>
+<td></td>
+<td>21</td>
+<td>com.olx.runners.TestRunner@609db43b</td></tr>
+<tr>
+<td title='com.olx.runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.olx.runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Start login using a phone number", "OLX Home Page"</td>
+<td></td>
+<td>61</td>
+<td>com.olx.runners.TestRunner@609db43b</td></tr>
+<tr>
+<td title='com.olx.runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.olx.runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Enter phone number to login while posting an ad", "OLX Post Ad Login Flow"</td>
+<td></td>
+<td>63</td>
+<td>com.olx.runners.TestRunner@609db43b</td></tr>
+<tr>
+<td title='com.olx.runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.olx.runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search for Scooters in Madhya Pradesh", "Category and Location Search"</td>
+<td></td>
+<td>132</td>
+<td>com.olx.runners.TestRunner@609db43b</td></tr>
 </table><p>
 </body>
 </html>
