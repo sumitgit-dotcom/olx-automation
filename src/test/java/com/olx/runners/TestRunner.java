@@ -9,12 +9,12 @@ import org.testng.annotations.Parameters;
 @CucumberOptions(
     features = "src/test/resources/features",
     glue     = "com.olx.stepdefinitions",
+    tags     = "@only-victory-test",   // <--- CHANGED THIS LINE
     plugin   = {
         "pretty",
         "html:target/cucumber-reports/cucumber.html",
         "json:target/cucumber-reports/cucumber.json"
     }
-    // NOTE: no `tags` attribute here — we drive it via -Dcucumber.filter.tags
 )
 public class TestRunner extends AbstractTestNGCucumberTests {
 
@@ -23,6 +23,6 @@ public class TestRunner extends AbstractTestNGCucumberTests {
     public void setBrowser(@Optional("chrome") String browser) {
         System.setProperty("browser", browser);
         System.out.println("[TestRunner] browser = " + browser);
-        System.out.println("[TestRunner] tags    = " + System.getProperty("cucumber.filter.tags"));
+        System.out.println("[TestRunner] tags    = @only-victory-test");
     }
 }

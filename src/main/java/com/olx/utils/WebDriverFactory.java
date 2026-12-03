@@ -13,6 +13,16 @@ public class WebDriverFactory {
     	
     	
     	ChromeOptions options = new ChromeOptions();
+    	
+    	if (Boolean.parseBoolean(System.getProperty("headless", "false"))) {
+    	    options.addArguments("--headless=new");
+    	    options.addArguments("--disable-gpu");
+    	    options.addArguments("--window-size=1920,1080");
+    	    
+    	    options.addArguments("--no-sandbox");
+    	    options.addArguments("--disable-dev-shm-usage");
+    	    options.addArguments("--remote-allow-origins=*");
+    	}
     	options.addArguments(
     	    "--host-resolver-rules=MAP googleads.g.doubleclick.net 127.0.0.1," +
     	    "MAP pagead2.googlesyndication.com 127.0.0.1," +
@@ -20,6 +30,10 @@ public class WebDriverFactory {
     	    "MAP www.googletagservices.com 127.0.0.1," +
     	    "MAP securepubads.g.doubleclick.net 127.0.0.1"
     	);
+    	
+    	
+    	
+    	
         if (driver.get() == null) {
             // Reads browser from the TestNG XML parameter
             String browser = System.getProperty("browser", "chrome").toLowerCase();

@@ -7,7 +7,7 @@
         <methods>
           <include name="setUpClass"/>
           <include name="tearDownClass"/>
-          <include name="runScenario" invocation-numbers="7"/>
+          <include name="runScenario" invocation-numbers="0"/>
           <include name="setBrowser"/>
         </methods>
       </class> <!-- com.olx.runners.TestRunner -->
